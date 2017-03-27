@@ -1,3 +1,4 @@
 Using composer:
-
-`composer require slackbot/slackbot`
+```
+composer require slackbot/slackbot
+```
