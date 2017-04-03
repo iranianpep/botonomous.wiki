@@ -3,8 +3,8 @@ Depending on the way that the framework interacts with Slack the right configura
 * Slash Command
 * Events API
 
-## Webhook Configurations
+### Webhook Configurations
 
-## Slash Command Configurations
+### Slash Command Configurations
 
-## Events API Configurations
+### Events API Configurations
