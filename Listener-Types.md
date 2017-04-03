@@ -3,7 +3,9 @@ Depending on the way that the framework interacts with Slack the right configura
 * Slash Command
 * Events API
 
-### Webhook Configurations
+### Outgoing Webhook Configurations
+If you have chosen [webhooks](https://api.slack.com/custom-integrations/outgoing-webhooks) to create your application you need to set the following configurations:
+* listenerType -> `webhook`
 
 ### Slash Command Configurations
 
