@@ -16,3 +16,4 @@ If you have chosen [Slash Commands](https://api.slack.com/slash-commands) to cre
 * `clientSecret` -> This can be found at `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/general`
 * `apiAppId` -> This can be found in the this URL: `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/general`
 * `apiToken` -> This can be found at `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/oauth`
+* `botUserId` -> If the app is used internally the only way is to check the raw request from slack, otherwise once a team authorize your app, you will receive the bot user id as well as the access token
