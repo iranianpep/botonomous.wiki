@@ -18,7 +18,7 @@
 | noCommandMessage | string | Yes | Message in case no command found in the message |
 | unknownCommandMessage | string | Yes | Message in case the command in the message is unknown |
 | confirmReceivedMessage | string | Yes | Message in case a message is received by the bot |
-| listenerType | string | Yes | Type of the listener for Slack requests. Possible values: `webhook`, `event`. Find more at [here](/Listener-Types) |
+| listenerType | string | Yes | Type of the listener for Slack requests. Possible values: `webhook`, `event`. Find more at [here](https://github.com/iranianpep/slackbot/wiki/Listener-Types) |
 | clientId | string | Yes | App credential: client id - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | clientSecret | string | Yes | App credential: client secret - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | scopes | array | Yes | App credential: permission scopes - This is required for Event listeners and can be found at https://api.slack.com/apps |
