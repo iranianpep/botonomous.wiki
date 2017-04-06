@@ -2,7 +2,7 @@
 |:----------|:-----|:---------|:------------|
 | baseUrl | string | Yes | Base URL for the listener. value: `http://localhost:8888` |
 | timezone | string | Yes | Time zone of the framework. Default value: `Australia/Melbourne` |
-| apiToken | string | Yes | Your API key which can be found at Custom Integrations -> Bots -> Edit configuration (https://codejetter.slack.com/apps/manage/custom-integrations). This is required for outgoing webhook listeners |
+| accessToken | string | Yes | Your access key which can be found at Custom Integrations -> Bots -> Edit configuration (https://codejetter.slack.com/apps/manage/custom-integrations). This is required for outgoing webhook listeners |
 | channel | string | No | Default channel if no channel is specified in `send` function. Default value: `#general` |
 | botUserId | string | No | Bot id |
 | botUsername | string | No | Bot username |
