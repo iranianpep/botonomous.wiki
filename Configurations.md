@@ -23,4 +23,3 @@
 | clientSecret | string | Yes | App credential: client secret - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | scopes | array | Yes | App credential: permission scopes - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | apiAppId | string | Yes | The unique identifier for the application. This is required for Event listeners and can be found at https://api.slack.com/apps and your app url |
-| respondOk | boolean | Yes | Whether the bot responds with `200 OK` on receiving a request from Slack or not. Must be `true` all the time except for testing |
