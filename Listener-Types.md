@@ -9,7 +9,7 @@ If you have chosen [Slash Commands](https://api.slack.com/slash-commands) to cre
 * `verificationToken` -> This can be found at `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/general`
 
 ### Events API Configurations
-* `listenerType` -> `slashCommand`
+* `listenerType` -> `event`
 * `response` -> `slack`
 * `verificationToken` -> This can be found at `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/general`
 * `clientId` -> This can be found at `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/general`
