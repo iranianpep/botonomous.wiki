@@ -7,3 +7,6 @@ Using composer:
 ```
 composer create-project slackbot/slackbot
 ```
+### Configurations
+Setting the configurations and mainly choosing the right listener type for your bot are the first things to do after the installation. You can find more about the configurations and listener types at [here](https://github.com/iranianpep/slackbot/wiki/Configurations) and [here](https://github.com/iranianpep/slackbot/wiki/Listener-Types) accordingly.
+
