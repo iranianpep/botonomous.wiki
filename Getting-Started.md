@@ -13,4 +13,4 @@ Setting the configurations and mainly choosing the right listener type for your 
 You can make sure the configurations are set properly by sending a `/ping` command and getting the response `pong`.
 
 ### Creating a plugin
-Now that your bot can interact with Slack you may extend its functionality by creating a new plugin. This is explained in [here](https://github.com/iranianpep/slackbot/wiki/Creating-a-plugin).
+Now that your bot can interact with Slack you may extend its functionality by creating a new plugin. This is explained [here](https://github.com/iranianpep/slackbot/wiki/Creating-a-plugin).
