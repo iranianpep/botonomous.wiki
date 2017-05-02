@@ -18,4 +18,4 @@ Setting the configurations and mainly choosing the right listener type for your 
 Once you have done with the configurations type `/ping` in a channel and you should receive `pong`.
 
 ### Creating a plugin
-Now that your bot can interact with Slack you may extend its functionality by creating a new plugin. This is explained [here](https://github.com/iranianpep/slackbot/wiki/Creating-a-plugin).
+Now that your bot can interact with Slack you may extend its functionality by creating a new plugin which is explained [here](https://github.com/iranianpep/slackbot/wiki/Creating-a-plugin).
