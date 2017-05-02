@@ -4,6 +4,5 @@ If your bot is going to be published and used by other teams publicly you need t
 In order to generate an [Add to Slack](https://api.slack.com/docs/slack-button) button use this:
 
 ```
-$oAuth = new OAuth();
-$addButtonHtml = $oAuth->generateAddButton();
+$addButtonHtml = (new OAuth())->generateAddButton();
 ```
