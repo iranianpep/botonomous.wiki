@@ -15,7 +15,7 @@ src/Slackbot/public
 ### Configurations
 Setting the configurations and mainly choosing the right listener type for your bot are the first things to do after the installation. You can find more about the configurations and listener types at [here](https://github.com/iranianpep/slackbot/wiki/Configurations) and [here](https://github.com/iranianpep/slackbot/wiki/Listener-Types) accordingly.
 
-You can make sure the configurations are set properly by sending a `/ping` command and getting the response `pong`.
+Once you have done with the configurations type `/ping` in a channel and you should receive `pong`.
 
 ### Creating a plugin
 Now that your bot can interact with Slack you may extend its functionality by creating a new plugin. This is explained [here](https://github.com/iranianpep/slackbot/wiki/Creating-a-plugin).
