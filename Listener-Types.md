@@ -1,4 +1,4 @@
-Depending on the way that the framework interacts with Slack the right configurations need to be set in `src/Slackbot/Config.php`. Currently, the following methods are supported:
+Depending on the way that the framework interacts with Slack the right configurations need to be set in `src/Botonomous/Config.php`. Currently, the following methods are supported:
 * Slash Commands
 * Events API
 
