@@ -2,11 +2,11 @@
 |:----------|:-----|:---------|:------------|
 | baseUrl | string | Yes | Base URL for the listener. value: `http://localhost:8888` |
 | timezone | string | Yes | Time zone of the framework. Default value: `Australia/Melbourne` |
-| accessToken | string | Yes | Your access key which can be found at Custom Integrations -> Bots -> Edit configuration ([here](https://codejetter.slack.com/apps/manage/custom-integrations)). This is required for outgoing webhook listeners |
+| accessToken | string | Yes | App bot access token |
 | channel | string | No | Default channel if no channel is specified in `send` function. Default value: `#general` |
 | botUserId | string | No | Bot id |
 | botUsername | string | No | Bot username |
-| verificationToken | string | Yes | Slack verification token which can be found at Custom Integrations settings. It can be found at [here](https://api.slack.com/apps) |
+| verificationToken | string | Yes | The token to verify that the requests come from Slack. It can be found at [here](https://api.slack.com/apps) |
 | chatLogging | boolean | Yes | If `true`, all the conversations are logged in a simple text file |
 | tmpFolder | string | Yes | Temporary folder for the log file |
 | chatLoggingFile | Yes | string | Log file name |
