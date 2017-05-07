@@ -12,7 +12,7 @@
 | chatLoggingFileName | Yes | string | Log file name |
 | iconURL | string | Yes | Bot image URL |
 | asUser | boolean | Yes | Whether the bot responds as a user or not |
-| response | string | Yes | Response type. Possible values: `slack`, `json`, `slashCommand` |
+| response | string | Yes | Response type. Possible values: `slack`, `json`, `slashCommand`. It also can be empty string and the response will be specified based on listener type automatically |
 | defaultCommand | string | Yes | Default command if no command has been specified in the message |
 | commandPrefix | string | Yes | Command prefix. Default value: `/` |
 | noCommandMessage | string | Yes | Message in case no command found in the message |
