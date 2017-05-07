@@ -6,7 +6,7 @@
 | channel | string | No | Default channel if no channel is specified in `send` function. Default value: `#general` |
 | botUserId | string | No | Bot id |
 | botUsername | string | No | Bot username |
-| verificationToken | string | Yes |Slack verification token which can be found at Custom Integrations settings. This is required for outgoing webhook and event listeners. This also can be used for slash commands as well. For Event listeners and can be found at [here](https://api.slack.com/apps) |
+| verificationToken | string | Yes | Slack verification token which can be found at Custom Integrations settings. It can be found at [here](https://api.slack.com/apps) |
 | chatLogging | boolean | Yes | If `true`, all the conversations are logged in a simple text file |
 | tmpFolder | string | Yes | Temporary folder for the log file |
 | chatLoggingFile | Yes | string | Log file name |
@@ -23,3 +23,4 @@
 | clientSecret | string | Yes | App credential: client secret - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | scopes | array | Yes | App credential: permission scopes - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | appId | string | Yes | The unique identifier for the application. This is required for Event listeners and can be found at https://api.slack.com/apps and your app url |
+| accessControlEnabled | Yes | Whether access control is enabled or not |
