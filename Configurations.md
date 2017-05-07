@@ -8,8 +8,8 @@
 | botUsername | string | No | Bot username |
 | verificationToken | string | Yes |Slack verification token which can be found at Custom Integrations settings. This is required for outgoing webhook and event listeners. This also can be used for slash commands as well. For Event listeners and can be found at [here](https://api.slack.com/apps) |
 | chatLogging | boolean | Yes | If `true`, all the conversations are logged in a simple text file |
-| tmpFolderName | string | Yes | Temporary folder for the log file |
-| chatLoggingFileName | Yes | string | Log file name |
+| tmpFolder | string | Yes | Temporary folder for the log file |
+| chatLoggingFile | Yes | string | Log file name |
 | iconURL | string | Yes | Bot image URL |
 | asUser | boolean | Yes | Whether the bot responds as a user or not |
 | response | string | Yes | Response type. Possible values: `slack`, `json`, `slashCommand`. It also can be empty string and the response will be specified based on listener type automatically |
@@ -18,8 +18,8 @@
 | noCommandMessage | string | Yes | Message in case no command found in the message |
 | unknownCommandMessage | string | Yes | Message in case the command in the message is unknown |
 | confirmReceivedMessage | string | Yes | Message in case a message is received by the bot |
-| listenerType | string | Yes | Type of the listener for Slack requests. Possible values: `slashCommand`, `event`. Find more at [here](https://github.com/iranianpep/botonomous/wiki/Listener-Types) |
+| listener | string | Yes | Type of the listener for Slack requests. Possible values: `slashCommand`, `event`. Find more at [here](https://github.com/iranianpep/botonomous/wiki/Listener-Types) |
 | clientId | string | Yes | App credential: client id - This is required for Event listeners and can be found [here](https://api.slack.com/apps) |
 | clientSecret | string | Yes | App credential: client secret - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | scopes | array | Yes | App credential: permission scopes - This is required for Event listeners and can be found at https://api.slack.com/apps |
-| apiAppId | string | Yes | The unique identifier for the application. This is required for Event listeners and can be found at https://api.slack.com/apps and your app url |
+| appId | string | Yes | The unique identifier for the application. This is required for Event listeners and can be found at https://api.slack.com/apps and your app url |
