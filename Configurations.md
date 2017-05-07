@@ -23,4 +23,4 @@
 | clientSecret | string | Yes | App credential: client secret - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | scopes | array | Yes | App credential: permission scopes - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | appId | string | Yes | The unique identifier for the application. This is required for Event listeners and can be found at https://api.slack.com/apps and your app url |
-| accessControlEnabled | Yes | Whether access control is enabled or not |
+| accessControlEnabled | Boolean | Yes | Whether access control is enabled or not |
