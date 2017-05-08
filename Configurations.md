@@ -1,18 +1,17 @@
 |   Name    | Type | Required | Description |
 |:----------|:-----|:---------|:------------|
-| baseUrl | string | Yes | Base URL for the listener. value: `http://localhost:8888` |
 | timezone | string | Yes | Time zone of the framework. Default value: `Australia/Melbourne` |
-| accessToken | string | Yes | App bot access token |
-| channel | string | No | Default channel if no channel is specified in `send` function. Default value: `#general` |
+| oAuthToken | string | Yes | OAuth Access Token |
+| botUserToken | string | No | Bot User OAuth Access Token |
+| channel | string | No | Default channel name or id. if no channel is specified in `send` function. Default value: `#general` |
 | botUserId | string | No | Bot id |
 | botUsername | string | No | Bot username |
 | verificationToken | string | Yes | The token to verify that the requests come from Slack. It can be found at [here](https://api.slack.com/apps) |
 | chatLogging | boolean | Yes | If `true`, all the conversations are logged in a simple text file |
-| tmpFolder | string | Yes | Temporary folder for the log file |
 | chatLoggingFile | Yes | string | Log file name |
 | iconURL | string | Yes | Bot image URL |
 | asUser | boolean | Yes | Whether the bot responds as a user or not |
-| response | string | Yes | Response type. Possible values: `slack`, `json`, `slashCommand`. It also can be empty string and the response will be specified based on listener type automatically |
+| response | string | No | Response type. Possible values: `slack`, `json`, `slashCommand`. It also can be empty string and the response will be specified based on listener type automatically |
 | defaultCommand | string | Yes | Default command if no command has been specified in the message |
 | commandPrefix | string | Yes | Command prefix. Default value: `/` |
 | noCommandMessage | string | Yes | Message in case no command found in the message |
