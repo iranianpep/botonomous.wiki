@@ -7,8 +7,8 @@
 | botUserId | string | No | Bot id |
 | botUsername | string | No | Bot username |
 | verificationToken | string | Yes | The token to verify that the requests come from Slack. It can be found at [here](https://api.slack.com/apps) |
-| chatLogging | boolean | Yes | If `true`, all the conversations are logged in a simple text file |
-| chatLoggingFile | Yes | string | Log file name |
+| chatLogging | boolean | No | If `true`, all the conversations are logged in a simple text file |
+| chatLoggingFile | string | No | Log file name |
 | iconURL | string | Yes | Bot image URL |
 | asUser | boolean | Yes | Whether the bot responds as a user or not |
 | response | string | No | Response type. Possible values: `slack`, `json`, `slashCommand`. It also can be empty string and the response will be specified based on listener type automatically |
@@ -22,4 +22,4 @@
 | clientSecret | string | Yes | App credential: client secret - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | scopes | array | Yes | App credential: permission scopes - This is required for Event listeners and can be found at https://api.slack.com/apps |
 | appId | string | Yes | The unique identifier for the application. This is required for Event listeners and can be found at https://api.slack.com/apps and your app url |
-| accessControlEnabled | Boolean | Yes | Whether access control is enabled or not |
+| accessControlEnabled | boolean | Yes | Whether access control is enabled or not |
