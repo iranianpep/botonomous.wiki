@@ -4,13 +4,13 @@
 | oAuthToken | string | Yes | OAuth Access Token |
 | botUserToken | string | No | Bot User OAuth Access Token |
 | channel | string | No | Default channel name or id. if no channel is specified in `send` function. Default value: `#general` |
-| botUserId | string | No | Bot id |
+| botUserId | string | Yes | Bot id |
 | botUsername | string | No | Bot username |
 | verificationToken | string | Yes | The token to verify that the requests come from Slack. It can be found at [here](https://api.slack.com/apps) |
 | chatLogging | boolean | No | If `true`, all the conversations are logged in a simple text file |
 | chatLoggingFile | string | No | Log file name |
-| iconURL | string | Yes | Bot image URL |
-| asUser | boolean | Yes | Whether the bot responds as a user or not |
+| iconURL | string | No | Bot image URL |
+| asUser | boolean | No | Whether the bot responds as a user or not |
 | response | string | No | Response type. Possible values: `slack`, `json`, `slashCommand`. It also can be empty string and the response will be specified based on listener type automatically |
 | defaultCommand | string | Yes | Default command if no command has been specified in the message |
 | commandPrefix | string | Yes | Command prefix. Default value: `/` |
