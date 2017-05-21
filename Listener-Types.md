@@ -5,12 +5,10 @@ Depending on the way that the framework interacts with Slack the right configura
 ### Slash Command Configurations
 If you have chosen [Slash Commands](https://api.slack.com/slash-commands) to create your application you need to set the following configurations:
 * `listener` -> `slashCommand`
-* `response` -> empty string or `slashCommand`
 * `verificationToken` -> This can be found at `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/general`
 
 ### Events API Configurations
 * `listener` -> `event`
-* `response` -> empty string or `slack`
 * `verificationToken` -> This can be found at `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/general`
 * `clientId` -> This can be found at `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/general`
 * `clientSecret` -> This can be found at `https://api.slack.com/apps/YOUR_APP_ID_GOES_HERE/general`
