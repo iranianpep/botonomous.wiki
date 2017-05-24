@@ -3,7 +3,6 @@
 | timezone | string | Yes | Time zone of the framework. Default value: `Australia/Melbourne` |
 | oAuthToken | string | Yes | OAuth Access Token |
 | botUserToken | string | No | Bot User OAuth Access Token |
-| channel | string | No | Default channel name or id. if no channel is specified in `send` function. Default value: `#general` |
 | botUserId | string | Yes | Bot id |
 | botUsername | string | No | Bot username |
 | verificationToken | string | Yes | The token to verify that the requests come from Slack. It can be found at [here](https://api.slack.com/apps) |
