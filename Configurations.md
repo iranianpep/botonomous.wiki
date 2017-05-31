@@ -6,8 +6,8 @@
 | botUserId | string | Yes | Bot id |
 | botUsername | string | No | Bot username |
 | verificationToken | string | Yes | The token to verify that the requests come from Slack. It can be found at [here](https://api.slack.com/apps) |
-| chatLogging | boolean | No | If `true`, all the conversations are logged in a simple text file |
-| chatLoggingFile | string | No | Log file name |
+| log | boolean | No | If `true`, all the conversations are logged in a simple text file |
+| logFile | string | No | Log file name |
 | iconURL | string | No | Bot image URL |
 | asUser | boolean | No | Whether the bot responds as a user or not |
 | defaultCommand | string | Yes | Default command if no command has been specified in the message |
