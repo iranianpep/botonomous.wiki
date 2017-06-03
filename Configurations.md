@@ -6,12 +6,7 @@
 | botUserId | string | Yes | Bot id |
 | botUsername | string | No | Bot username |
 | verificationToken | string | Yes | The token to verify that the requests come from Slack. It can be found at [here](https://api.slack.com/apps) |
-| logger | array | No | Includes logger configurations: 
-|   Name    | Type | Required | Description |
-|:----------|:-----|:---------|:------------|
-|-|-|-|-|
-|
-| logFile | string | No | Log file name |
+| logger | array | No | Includes logger configurations |
 | iconURL | string | No | Bot image URL |
 | asUser | boolean | No | Whether the bot responds as a user or not |
 | defaultCommand | string | Yes | Default command if no command has been specified in the message |
